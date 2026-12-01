@@ -26,13 +26,10 @@ dependencies:
   # Visualization
   - matplotlib
   - seaborn
-  - graphviz
-  - python-graphviz
+  - scipy
 
   # ML and Statistics
   - scikit-learn
-  - shap
-  - scipy
 
   # Utilities
   - tqdm
