@@ -1,4 +1,4 @@
-name: aai4323_hw12
+name: aai4323_hw14
 channels:
   - conda-forge
   - defaults
@@ -26,10 +26,13 @@ dependencies:
   # Visualization
   - matplotlib
   - seaborn
-  - scipy
+  - graphviz
+  - python-graphviz
 
   # ML and Statistics
   - scikit-learn
+  - shap
+  - scipy
 
   # Utilities
   - tqdm
