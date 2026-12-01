@@ -12,7 +12,7 @@
                 "ms-toolsai.jupyter"
             ],
             "settings": {
-                "python.defaultInterpreterPath": "/opt/conda/envs/aai4323_14/bin/python",
+                "python.defaultInterpreterPath": "/opt/conda/envs/aai4323_hw14/bin/python",
                 "python.terminal.activateEnvironment": true,
                 "terminal.integrated.defaultProfile.linux": "bash",
                 "terminal.integrated.profiles.linux": {
