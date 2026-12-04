@@ -10,6 +10,8 @@ conda env update \
     --file aai4323_conda_hw14.yml \
     --prune
 
+conda run --name aai4323_hw14 python -m pip install shap
+
 echo "Checking the environment..."
 
 conda run --name aai4323_hw14 python --version
