@@ -23,8 +23,7 @@ dependencies:
 
   # ML and Statistics
   - scikit-learn
-  - shap
-
+  
   # Utilities
   - tqdm
   - python-dotenv
