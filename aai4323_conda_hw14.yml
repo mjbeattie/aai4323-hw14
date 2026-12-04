@@ -13,15 +13,8 @@ dependencies:
   - numpy=1.26.4
   - pandas=2.1.4
 
-  # Jupyter ecosystem
-  - jupyterlab
+  # VS Code notebook kernel
   - ipykernel
-  - ipywidgets
-  - notebook
-  - nbconvert
-  - nbformat
-  - jupyter_client
-  - jupyter_core
 
   # Visualization
   - matplotlib
@@ -30,6 +23,7 @@ dependencies:
 
   # ML and Statistics
   - scikit-learn
+  - shap
 
   # Utilities
   - tqdm
